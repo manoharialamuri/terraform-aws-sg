@@ -1,7 +1,7 @@
 locals {
   common_tags = {
     project = var.project
-    enviornment = var.enviornment
+    environment = var.environment
     terraform = "true"
   }
 }
